@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "change_type": "kb",
+  "last_target_path": "kb/public/ivan-kb-public/references/option-b-smoke-test.md",
+  "approved_source_sha": "6481bc65fd142337bd487deb93de906e1e60cd1f",
+  "approved_by": "nav",
+  "approved_at": "2026-12-24T21:13:55.056Z",
+  "files": {
+    "kb/public/ivan-kb-public/references/smoke-test.md": "3cb6b1417463f577f1fe730ac22abef5299871fd003c10f30f96891e270306b5",
+    "kb/public/ivan-kb-public/references/option-b-smoke-test.md": "a0c42ca516c8a6907c15da03ca66cbf0c03fa019596457fd139144d6d36ddff0"
+  }
+}
